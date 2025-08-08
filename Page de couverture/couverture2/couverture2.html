@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main {
+            position: absolute;
+            height: 1102px;
+            width: 774px;
+            top: 0px;
+            left: 0px;
+            background-color: white;
+            z-index: 0;
+        }
+
+        .quarter-circle {
+            background-color: rgba(200, 224, 250, 1);
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            right: 0;
+            bottom: 0;
+            border-bottom-left-radius: 100px;
+            z-index: 0;
+            top: 0;
+        }
+
+        .half-circle {
+            background-color: rgba(200, 224, 250, 1);
+            position: absolute;
+            width: 250px;
+            height: 250px;
+            border-radius: 0 100% 100% 0;
+            left: -130px;
+            top: -50px;
+            z-index: 0;
+        }
+
+        .logo {
+            position: absolute;
+            z-index: 1;
+            color: rgba(44, 44, 44, 1);
+            font-family: Segoe UI;
+            font-style: normal;
+            font-weight: bold;
+            font-size: 37px;
+            width: 100px;
+            height: 80px;
+            left: 320px;
+            top: 62px;
+        }
+
+        .titre {
+            left: 185px;
+            top: 215px;
+            position: absolute;
+            z-index: 1;
+            width: 385px;
+            height: 500px;
+            text-align: center;
+            font-family: Segoe UI;
+            font-style: normal;
+            font-weight: bold;
+            font-size: 70px;
+            color: rgba(40, 139, 245, 1);
+        }
+
+        .text {
+            z-index: 1;
+            left: 82px;
+            top: 410px;
+            position: absolute;
+            width: 632px;
+            height: 199px;
+            text-align: center;
+            font-family: Segoe UI;
+            font-style: normal;
+            font-weight: bold;
+            font-size: 21px;
+            color: rgba(40, 45, 49, 1);
+        }
+
+        .half-circle2 {
+            background-color: rgba(200, 224, 250, 1);
+            position: absolute;
+            width: 774px;
+            height: 387px;
+            border-radius: 367px 367px 0 0;
+            z-index: 0;
+            bottom: 0;
+        }
+
+        .image {
+            z-index: 3;
+            position: absolute;
+            width: 600px;
+            height: 480px;
+            left: 70px;
+            top: 572px;
+
+        }
+
+        .imageContainer {
+            position: absolute;
+            width: 600px;
+            height: 480px;
+            bottom: 0;
+            left: 70px;
+            z-index: 2;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="quarter-circle"></div>
+        <div class="half-circle"></div>
+        <div class="logo">
+            <span>Logo</span>
+        </div>
+        <div class="titre">
+            <span>Le Lorem<br />Ipsum</span>
+        </div>
+        <div class="text">
+            <span>Le Lorem Ipsum est simplement du faux texte employé dans la composition et la mise en page avant
+                impression. Le Lorem Ipsum est le faux texte standard de l'imprimerie depuis les années 1500, quand un
+                imprimeur anonyme assembla</span>
+        </div>
+        <div class="half-circle2">
+
+        </div>
+        <div class="imageContainer"></div>
+        <img class="image" src="team-working-on-innovative-ide.png">
+
+    </div>
+</body>
+
+</html>

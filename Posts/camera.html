@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main {
+            width: 1080px;
+            height: 1080px;
+            background-color: white;
+            z-index: 0;
+            left: 0;
+            top: 0;
+        }
+
+        .image {
+            position: absolute;
+            z-index: 0;
+            width: 1080px;
+            height: 1080px;
+        }
+
+        .imagebas {
+            position: absolute;
+            z-index: 1;
+            bottom: 0;
+            width: 1080px;
+            top: 810px;
+        }
+
+        .logo {
+            position: absolute;
+            align-items: center;
+            z-index: 1;
+            width: 120px;
+            height: 50px;
+            left: 40%;
+            top: 5%;
+            font-family: "Segoe UI";
+            font-style: normal;
+            font-weight: bold;
+            font-size: 50px;
+            color: rgb(255, 255, 255);
+        }
+
+        .titre {
+            position: absolute;
+            z-index: 2;
+            width: 570px;
+            height: 100px;
+            font-family: "Segoe UI";
+            font-style: normal;
+            font-weight: bold;
+            font-size: 92px;
+            color: rgb(251, 222, 32);
+            left: 257px;
+            top: 268px;
+        }
+
+        .text {
+            position: absolute;
+            z-index: 2;
+            width: 560px;
+            height: 200px;
+            font-family: "Segoe UI";
+            font-style: normal;
+            font-weight: normal;
+            font-size: 25px;
+            color: rgb(255, 255, 255);
+            left: 261px;
+            top: 400px;
+            text-align: center;
+        }
+
+        .imagecontainer {
+            position: absolute;
+            width: 650px;
+            height: 650px;
+            left: 216px;
+            top: 476px;
+            z-index: 2;
+        }
+
+        .imagecam {
+            position: absolute;
+            width: 650px;
+            height: 650px;
+            z-index: 3;
+
+        }
+
+        .site {
+            transform: matrix(1, 0, 0, 1, -121.5, 847.5) rotate(90deg);
+            color: white;
+            z-index: 2;
+            position: absolute;
+            width: 360px;
+            height: 50px;
+            font-family: "Segoe UI";
+            font-style: normal;
+            font-weight: bold;
+            font-size: 24px;
+            letter-spacing: 4.91px;
+        }
+
+        .logosocial {
+            position: absolute;
+            width: 180px;
+            height: 60px;
+            z-index: 2;
+            left: 890px;
+            top: 993px;
+        }
+
+        .imagesocial {
+            width: 180px;
+            height: 60px;
+            z-index: 3;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="background">
+            <img class="image"
+                src="https://rapido-software.s3.eu-west-3.amazonaws.com/rapidosoftware/template_images/GS3zDmAijir2piZH6zwnTMu3Erpkqi3nS3rOXzrg.png" />
+            <img class="imagebas"
+                src="https://rapido-software.s3.eu-west-3.amazonaws.com/rapidosoftware/template_images/DmyCU2foMhl4V9XY3i1aCnLjHXkXh6CRdyeT6Lzl.png" />
+        </div>
+        <div class="logo">
+            <span>Logo</span>
+        </div>
+        <div class="titre">
+            <span>Lorem Ipsum</span>
+        </div>
+        <div class="text">
+            <span>Lorem Ipsum is simply dummy text of the printing <br />and typesetting industry.</span>
+        </div>
+        <div class="imagecontainer">
+            <img class="imagecam"
+                src="https://rapido-software.s3.eu-west-3.amazonaws.com/rapidosoftware/template_images/avXSqsbioQ46xf4OSSTsrrql5XZgQNmkNkX5rdXa.png" />
+        </div>
+        <div class="site">
+            <span>www.siteweb.com</span>
+        </div>
+        <div class="logosocial">
+            <img class="imagesocial"
+                src="https://rapido-software.s3.eu-west-3.amazonaws.com/rapidosoftware/template_images/ArTKv9cIwuhR77ZMjg72A7hyShvvVywnp7CSS1YJ.png" />
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<style>
+		.main {
+			position: relative;
+			overflow: hidden;
+			width: 1080px;
+			height: 1080px;
+			background-color: white;
+			z-index: 0;
+			left: 0;
+			top: 0;
+			z-index: 0;
+		}
+
+		.circle1 {
+			width: 450px;
+			height: 250px;
+			position: absolute;
+			z-index: 1;
+			background-color: rgba(119, 139, 114, 1);
+			border-radius: 50%;
+			top: -100px;
+			left: -120px;
+		}
+
+		.circle2 {
+			width: 450px;
+			height: 300px;
+			position: absolute;
+			z-index: 1;
+			background-color: rgba(119, 139, 114, 1);
+			border-radius: 50%;
+			bottom: 0;
+			left: -110px;
+			top: 90%;
+		}
+
+		.circle3 {
+			width: 300px;
+			height: 450px;
+			position: absolute;
+			z-index: 1;
+			background-color: rgba(119, 139, 114, 1);
+			border-radius: 50%;
+			bottom: 0;
+			left: 950px;
+			top: 70%;
+		}
+
+		.image {
+			z-index: 2;
+			position: absolute;
+			width: 1080px;
+			height: 1080px;
+			left: 0px;
+			top: 0px;
+		}
+
+		.logo {
+			z-index: 3;
+			left: 468px;
+			top: 41px;
+			position: absolute;
+			width: 145px;
+			height: 50px;
+			text-align: center;
+			font-family: Lato;
+			font-style: normal;
+			font-weight: bold;
+			font-size: 60px;
+			color: rgba(23, 23, 23, 1);
+			letter-spacing: 0.77px;
+		}
+
+		.titre {
+			z-index: 3;
+			position: absolute;
+			width: 800px;
+			height: 50px;
+			font-family: Lato;
+			font-style: normal;
+			color: rgba(119, 139, 114, 1);
+			left: 60px;
+			top: 300px;
+			font-weight: bold;
+			font-size: 70px;
+		}
+
+		.text {
+			z-index: 1;
+			left: 61px;
+			top: 483px;
+			position: absolute;
+			overflow: visible;
+			width: 440px;
+			height: 50px;
+			line-height: 38px;
+			margin-top: -4.5px;
+			text-align: left;
+			font-family: Dancing Script;
+			font-style: normal;
+			font-weight: bold;
+			font-size: 29px;
+			color: rgba(49, 49, 49, 1);
+			letter-spacing: 1.13px;
+		}
+		.box{
+			z-index: 1;
+			position: absolute;
+			width: 520px;
+			height: 100px;
+			border-radius: 50px;
+			top: 770px;
+			left: 150px;
+			background-color: rgba(119, 139, 114, 1);
+			display: flex;
+			align-items: center;
+			justify-content: center;
+		}
+		.txt{
+			z-index: 2;
+			font-weight: bold;
+			font-family: Lato;
+			font-size: 20px;
+			height: 50px;
+			color: white;
+			letter-spacing: 0.77px;
+			position: absolute;
+			top: 800px;
+			left: 180px;
+		}
+	</style>
+</head>
+
+<body>
+	<div class="main">
+		<div class="circle1"></div>
+		<div class="circle2"></div>
+		<div class="circle3"></div>
+		<div class="imagecontainer">
+			<img class="image" src="dfsfsdf_sfd.png">
+		</div>
+		<div class="logo">
+			<span>Logo</span>
+		</div>
+		<div class="titre">
+			<span>Petite conseil express !</span>
+		</div>
+		<div class="text">
+			<span>Ne noyez pas votre orchidée ! Un arrosage léger une fois par semaine suffit pour une floraison
+				parfaite .</span>
+		</div>
+		<div class="box">
+		</div>
+		<div class="txt">
+			<span >Livraison en 2h à Paris ou banlieue proche !</span>
+		</div>
+	</div>
+</body>
+
+</html>

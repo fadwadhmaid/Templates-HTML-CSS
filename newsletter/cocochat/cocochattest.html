@@ -1,0 +1,667 @@
+<style>
+    #full {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+    }
+
+    svg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+    }
+
+    #Dcouvrez_CocoChat_votre_assist,
+    #cocochat_new {
+        position: relative;
+        z-index: 2;
+    }
+
+    .header-content {
+        position: absolute;
+        top: 30%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        color: white;
+    }
+
+    #Dcouvrez_CocoChat_votre_assist {
+        font-family: "Segoe UI", sans-serif;
+        font-weight: bold;
+        font-size: 31px;
+        letter-spacing: 0.95px;
+    }
+
+    #cocochat_new {
+        width: 88px;
+        height: 80px;
+        margin-top: 3%;
+    }
+
+    .rectangle-container {
+        position: relative;
+        top: 15%;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 90%;
+        max-width: 60%;
+        background-color: rgb(255, 211, 86);
+        opacity: 0.9;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .rectangle-container span {
+        font-family: "Segoe UI", sans-serif;
+        font-weight: bold;
+        font-size: 16px;
+        color: rgb(41, 41, 41);
+    }
+
+    #Rectangle_31 {
+        fill: rgb(249, 207, 86);
+    }
+
+    .Rectangle_31 {
+        filter: drop-shadow(rgba(0, 0, 0, 0.16) 0px 13px 6px);
+        position: absolute;
+        overflow-x: visible;
+        overflow-y: visible;
+        width: 270px;
+        height: 229px;
+        left: 148px;
+        top: 640px;
+    }
+
+    #Rectangle_32 {
+        fill: rgb(249, 207, 86);
+    }
+
+    .container {
+        width: 80%;
+        margin-top: 40%;
+        max-width: 80%;
+        text-align: center;
+    }
+
+    .cards {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .card {
+        width: calc(50% - 0px);
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0px 4px 6px rgba(50, 49, 49, 0.1);
+        border-radius: 0 !important;
+        filter: drop-shadow(rgba(0, 0, 0, 0.16) 4px 0px 6px);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .card p {
+        text-align: center;
+        font-family: "Segoe UI";
+        font-style: normal;
+        font-weight: normal;
+        font-size: 14px;
+        color: rgb(54, 54, 54);
+        margin-top: 10px;
+    }
+
+    .card:nth-child(5) {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .container span {
+        font-family: "Segoe UI";
+        font-style: normal;
+        font-weight: bold;
+        font-size: 15px;
+        color: rgb(54, 54, 54);
+    }
+
+    .half-circle {
+        position: absolute;
+        width: 75px;
+        height: 150px;
+        background-color: rgb(249, 207, 86);
+        border-radius: 0 75px 75px 0;
+    }
+
+    .half-circle.left {
+        left: -37.5px;
+        top: 80%;
+    }
+
+    .circles {
+        overflow: hidden;
+    }
+
+    /**code css section 1*/
+    .section1 {
+        position: relative;
+        padding-top: 10%;
+        color: #fff;
+    }
+
+    .Rectangle_36 {
+        fill: rgb(255, 237, 186);
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: -1;
+        width: 100%;
+    }
+
+    .content-wrapper {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 15px;
+    }
+
+    .text-content {
+        flex: 1;
+        text-align: left;
+        padding-right: 20px;
+    }
+
+    #Rejoignez_la_communaut_CocoCha {
+        font-family: "Segoe UI", sans-serif;
+        font-weight: bold;
+        font-size: 20px;
+        color: rgb(86, 86, 86);
+        margin-bottom: 20px;
+    }
+
+    #Tlchargez_CocoChat_gratuitemen {
+        font-family: "Segoe UI", sans-serif;
+        font-weight: bold;
+        font-size: 20px;
+        color: rgb(62, 62, 62);
+        margin-bottom: 10px;
+    }
+
+    .Rectangle_37 {
+        width: 189px;
+        height: 32px;
+        background-color: rgb(62, 62, 62);
+        margin: 20px 0;
+    }
+
+    .btn-rdv {
+        display: inline-block;
+        /* Pour un meilleur comportement responsive */
+        background-color: rgb(62, 62, 62);
+        color: rgb(250, 251, 251);
+        /* Bleu moderne */
+        text-decoration: none;
+        font-weight: bold;
+        padding: 12px 20px;
+        border-radius: 8px;
+        text-align: center;
+        transition: all 0.3s ease-in-out;
+    }
+
+    #Tlchargez_CocoChat_ici {
+        font-family: "Segoe UI", sans-serif;
+        font-weight: bold;
+        font-size: 14px;
+        color: #fff;
+        text-align: center;
+    }
+
+    .image-content {
+        flex: 1;
+        text-align: center;
+    }
+
+    #graident-ai-robot-vectorart-1_ {
+        width: 374px;
+        height: 392px;
+        max-width: 100%;
+    }
+
+    /**css footer*/
+    body {
+        /*geniale*/
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        overflow-x: hidden;
+        display: flex;
+        flex-direction: column;
+        height: auto;
+    }
+
+    #Rectangle_38 {
+        fill: rgb(255, 216, 103);
+    }
+
+    .Rectangle_38 {
+        position: absolute;
+        width: 100%;
+        z-index: -1;
+    }
+
+    .section4 {
+        background-color: rgb(255, 217, 107);
+        overflow: hidden;
+        margin: 0;
+        height: auto;
+        margin-top: 10%;
+    }
+
+    .footer-wrapper {
+        margin-top: 0;
+        padding: 0 30px;
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        z-index: 1;
+    }
+
+    .footer-left {
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.footer-right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.footer-left img {
+    max-width: 150px; /* Taille de l'image ajustable */
+    height: auto;
+}
+.footer-right {
+    gap: 10px;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+}
+
+    #Rservez_un_crneau_gratuit__de_ {
+        white-space-collapse: collapse;
+        text-wrap-mode: nowrap;
+        font-family: "Segoe UI";
+        font-style: normal;
+        font-weight: bold;
+        font-size: 15px;
+        color: rgb(255, 255, 255);
+        letter-spacing: 0.68px;
+    }
+
+    #_bienttLquipe_FoodEatUp {
+        width: 284px;
+        white-space-collapse: collapse;
+        text-wrap-mode: nowrap;
+        font-family: "Segoe UI";
+        font-style: normal;
+        font-weight: bold;
+        font-size: 15px;
+        color: rgb(255, 255, 255);
+        letter-spacing: 1.94px;
+    }
+
+    #ID06_14_18_92_25 {
+        white-space-collapse: collapse;
+        text-wrap-mode: nowrap;
+        font-family: "Segoe UI";
+        font-style: normal;
+        font-weight: bold;
+        font-size: 15px;
+        color: rgb(255, 255, 255);
+        letter-spacing: 1.94px;
+    }
+
+    #wwwfoodeatupcom {
+        white-space-collapse: collapse;
+        text-wrap-mode: nowrap;
+        font-family: "Segoe UI";
+        font-style: normal;
+        font-weight: bold;
+        font-size: 15px;
+        color: rgb(255, 255, 255);
+        letter-spacing: 1.94px;
+    }
+
+    @media (max-width: 768px) {
+        .content-wrapper {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .text-content {
+            padding-right: 0;
+            margin-bottom: 30px;
+        }
+
+        .Rectangle_37 {
+            width: 160px;
+        }
+
+        #graident-ai-robot-vectorart-1_ {
+            width: 200px;
+            height: 220px;
+        }
+        .footer-wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-left, 
+    .footer-right {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+    }
+
+    @media (max-width: 480px) {
+        #Rejoignez_la_communaut_CocoCha {
+            font-size: 14px;
+        }
+
+        #Tlchargez_CocoChat_gratuitemen {
+            font-size: 16px;
+        }
+
+        .Rectangle_37 {
+            width: 140px;
+        }
+
+        #graident-ai-robot-vectorart-1_ {
+            width: 180px;
+            height: 200px;
+        }
+
+        #Rservez_un_crneau_gratuit__de_ {
+            font-size: 12px;
+        }
+
+        #_bienttLquipe_FoodEatUp {
+            font-size: 12px;
+        }
+
+        #ID06_14_18_92_25,
+        #wwwfoodeatupcom {
+            font-size: 14px;
+        }
+ 
+    
+    }
+
+    @media (max-width: 768px) {
+        .text-container {
+            padding: 0 20px;
+        }
+
+        #Rejoignez_la_communaut_CocoCha {
+            font-size: 14px;
+        }
+
+        #Tlchargez_CocoChat_gratuitemen {
+            font-size: 18px;
+        }
+
+        .Rectangle_37 {
+            width: 160px;
+        }
+
+        #graident-ai-robot-vectorart-1_ {
+            width: 200px;
+            height: 220px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        #Rejoignez_la_communaut_CocoCha {
+            font-size: 12px;
+        }
+
+        #Tlchargez_CocoChat_gratuitemen {
+            font-size: 16px;
+        }
+
+        .Rectangle_37 {
+            width: 140px;
+        }
+
+        #graident-ai-robot-vectorart-1_ {
+            width: 180px;
+            height: 200px;
+        }
+
+        .rectangle-container {
+        transform: translateX(-50%);
+        max-width: 80%;
+        background-color: rgb(255, 211, 86);
+        opacity: 0.9;
+        padding: 20px;
+        text-align: center;
+    }
+
+    }
+
+    @media (max-width: 768px) {
+        #Dcouvrez_CocoChat_votre_assist {
+            font-size: 15px;
+            margin-top: 7%;
+        }
+
+        #cocochat_new {
+            width: 50px;
+            height: 45px;
+            margin-top: 3%;
+        }
+
+        .rectangle-container {
+            width: 95%;
+            padding: 15px;
+            top: 9%;
+
+        }
+
+        .rectangle-container span {
+            font-size: 14px;
+        }
+
+        .container {
+            margin-top: 99%;
+
+        }
+
+        .half-circle {
+            width: 50px;
+            height: 100px;
+            border-radius: 0 50px 50px 0;
+        }
+
+        .half-circle.left {
+            left: -25px;
+            top: 50%;
+        }
+
+        .half-circle.right {
+            right: -25px;
+            top: 50%;
+            border-radius: 50px 0 0 50px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .card {
+            width: 100%;
+        }
+    }
+</style>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="full">
+        <!--header-->
+        <svg class="ID360_F_988466471_nJq5PeK2UhUM_p position-absolute ">
+            <radialGradient id="ID360_F_988466471_nJq5PeK2UhUM_p" spreadMethod="pad" x1="0" x2="0" y1="0" y2="0">
+                <stop offset="0" stop-color="#6d6d6d" stop-opacity="1">
+                </stop>
+                <stop offset="1" stop-color="#000" stop-opacity="1">
+                </stop>
+            </radialGradient>
+            <rect height="425" id="ID360_F_988466471_nJq5PeK2UhUM_p-2" rx="0" ry="0" width="100%" x="0" y="0">
+            </rect>
+        </svg>
+        <div class="header-content">
+            <img id="cocochat_new"
+                src="https://rapido-software.s3.eu-west-3.amazonaws.com/rapidosoftware/template_images/qLGqTZNhKwOcWzByubE9IrEr4A4KUQ0uJXLZrDk8.png"
+                class="img-fluid" /> <br>
+
+            <p id="Dcouvrez_CocoChat_votre_assist">
+                Découvrez CocoChat, votre assistant<br /> intelligent pour mieux manger<br /> au quotidien !
+            </p>
+        </div>
+        <div class="rectangle-container">
+            <span>
+                Imaginez un assistant qui vous aide à faire des choix alimentaires éclairés, qui propose des recettes
+                adaptées à vos envies, et avec lequel vous pouvez discuter comme avec un véritable coach ! CocoChat est
+                conçu pour vous accompagner vers une alimentation saine et adaptée à vos besoins, grâce à l’intelligence
+                artificielle et un avatar 3D interactif.
+            </span>
+        </div><br><br>
+        <!--end header-->
+        <!--debut cards-->
+        <div class="container">
+            <div id="">
+                <span class="fw-bold fs-3 mb-3">Le Lorem Ipsum est simplement</span>
+            </div><br>
+            <div class="cards">
+                <div class="card" style="background-color: rgb(249, 207, 86);">
+                    <span>1. Décryptage des étiquettes en un clin d’œil</span>
+                    <p>Plus besoin de chercher à comprendre les ingrédients et valeurs nutritionnelles. CocoChat analyse
+                        les
+                        étiquettes de vos produits pour vous donner des informations claires et utiles. Savoir ce que
+                        vous
+                        mangez
+                        n’a jamais été aussi facile !</p>
+                </div>
+                <div class="card" style="background-color: rgb(255, 237, 186);">
+                    <span>2. Recommandations <br />personnalisées de recettes</span>
+                    <p>Grâce à l’intelligence artificielle, CocoChat apprend à connaître vos goûts et vos préférences.
+                        En fonction de vos envies, de votre régime alimentaire ou des ingrédients disponibles, CocoChat
+                        vous propose des recettes variées et adaptées, pour chaque repas de la journée.</p>
+                </div>
+                <div class="card" style="background-color: rgb(255, 237, 186);">
+                    <span>3. Un avatar 3D pour des <br />conseils en temps réel</span>
+                    <p>Avec son avatar 3D interactif, CocoChat devient plus qu’une simple application. Vous pouvez
+                        dialoguer en temps réel pour poser des questions sur les recettes, obtenir des conseils
+                        nutritionnels, ou même pour recevoir des suggestions adaptées à vos objectifs personnels.</p>
+                </div>
+                <div class="card" style="background-color: rgb(249, 207, 86);">
+                    <span>4. Suivi de vos habitudes<br /> alimentaires</span>
+                    <p>CocoChat vous permet de suivre vos choix alimentaires et de voir vos progrès au fil du temps. Que
+                        ce soit pour améliorer votre alimentation, perdre du poids, ou simplement manger plus équilibré,
+                        CocoChat est là pour vous soutenir.</p>
+                </div>
+                <div class="card" style="background-color: rgb(255, 217, 107);">
+
+                    <span>5. Un compagnon pour adopter de meilleures habitudes</span>
+                    <p>CocoChat est conçu pour être un compagnon quotidien. Son objectif est de vous aider à manger
+                        mieux en vous offrant des conseils pratiques et en répondant à vos questions sur la nutrition.
+                    </p>
+                </div>
+            </div>
+            <div class="circles">
+                <div class="half-circle left"></div>
+            </div>
+        </div>
+        <!--end cards-->
+        <div class="section1">
+            <div class="container-fluid position-relative text-white py-5">
+                <svg class="Rectangle_36 position-absolute">
+                    <rect height="475" id="Rectangle_36" rx="0" ry="0" width="100%" x="0" y="0"></rect>
+                </svg>
+                <div class="content-wrapper">
+                    <!-- Left section with text and button -->
+                    <div class="text-content">
+                        <div id="Tlchargez_CocoChat_gratuitemen">
+                            <span>Téléchargez CocoChat gratuitement !</span>
+                        </div>
+                        <div id="Rejoignez_la_communaut_CocoCha">
+                            <span>Rejoignez la communauté CocoChat et découvrez toutes ses fonctionnalités en
+                                téléchargeant l'application dès aujourd'hui.</span>
+                        </div>
+                        <a href="#" class=" mt-3 btn-rdv">Téléchargez CocoChat ici</a>
+                        <!--<div id="Tlchargez_CocoChat_ici">
+                            <span>Téléchargez CocoChat ici</span>
+                        </div>-->
+                    </div>
+                    <!-- Right section with image -->
+                    <div class="image-content">
+                        <img id="graident-ai-robot-vectorart-1_"
+                            src="https://rapido-software.s3.eu-west-3.amazonaws.com/rapidosoftware/template_images/hkMvNDcDyRmkRjmsmbrUl7zCU9qws7hLrfE1MF6O.png" />
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--end section1-->
+        <!--section2-->
+        <div class="section3">
+            <div class="container text-center mt-5">
+                <div class="row">
+                    <div class="col-12">
+
+                        <span style="color:rgb(249, 207, 86) ;" class=" fw-bold fs-3 mb-3">Le Lorem Ipsum est
+                            simplement</span>
+                    </div>
+                    <div class="col-12">
+                        <span class="text-dark fs-5">Que vous soyez une start-up, une PME ou une grande entreprise,
+                            Braindcode est votre
+                            allié pour réussir dans le monde digital. Faites confiance à notre expertise pour donner
+                            vie à vos idées et atteindre vos ambitions.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--end section 2-->
+        <!-- Section Footer -->
+        <div class="section4">
+            <div class="container-fluid position-relative text-white py-5">
+                
+                <div class="footer-wrapper">
+                    <div class="footer-left">
+                        <img src="https://rapido-software.s3.eu-west-3.amazonaws.com/rapidosoftware/template_images/qLGqTZNhKwOcWzByubE9IrEr4A4KUQ0uJXLZrDk8.png" class="img-fluid mt-4 mt-md-0" ><br>
+                        <span id="Rservez_un_crneau_gratuit__de_">Réservez un créneau gratuit <br />de 30 min ici : Lien vers RDV</span>
+                    </div>
+                    <div class="footer-right">
+                        <span id="ID06_14_18_92_25" >06 14 18 92 25</span>
+                        <span id="wwwfoodeatupcom">www.foodeatup.com</span>
+                    </div>
+                </div>
+                <!-- Bottom Centered Text -->
+                <div class="footer-bottom">
+                    <span id="_bienttLquipe_FoodEatUp">À bientôt, L'équipe FoodEatUp</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+</body>

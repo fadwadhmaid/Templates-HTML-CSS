@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .full {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+
+
+        .black-rectangle {
+            position: absolute;
+            background-color: rgb(42, 42, 42);
+            color: white;
+            padding: 20px;
+            border-radius: 0;
+            max-width: 60%;
+            margin: 20px auto;
+            margin-top: -5%;
+            left: 10%;
+            text-align: center;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        #foodeatup_LOGO_2x {
+            left: 10%;
+            top: 5%;
+
+        }
+
+        #krakenimages-Y5bvRlcCx8k-unspl {
+            position: absolute;
+            width: 344px;
+            height: 468px;
+            left: 60%;
+            top: 0px;
+            overflow-x: visible;
+            overflow-y: visible;
+
+        }
+
+        #krakenimages-Y5bvRlcCx8k-unspl_q {
+            opacity: 0.52;
+            fill: rgb(225, 8, 25);
+        }
+
+        .krakenimages-Y5bvRlcCx8k-unspl_q {
+            position: absolute;
+            overflow-x: visible;
+            overflow-y: visible;
+            width: 256px;
+            height: 468px;
+            left: 422px;
+            top: 0px;
+        }
+
+        #Vous_cherchez__optimiser_la_ge {
+            left: 10%;
+            top: 360px;
+            position: absolute;
+            overflow-x: visible;
+            overflow-y: visible;
+            width: 60%;
+            height: 217px;
+            text-align: left;
+            font-family: "Segoe UI";
+            font-style: normal;
+            font-weight: normal;
+            font-size: 16px;
+            color: rgb(32, 30, 30);
+        }
+
+
+        #Rectangle_39 {
+            fill: rgb(203, 11, 22);
+        }
+
+        .Rectangle_39 {
+            position: absolute;
+            overflow-x: visible;
+            overflow-y: visible;
+            width: 59px;
+            height: 11px;
+            left: 53px;
+            top: 542px;
+        }
+
+        #Rectangle_3 {
+            fill: rgb(203, 11, 22);
+        }
+
+        .Rectangle_3 {
+            width: 59px;
+            height: 11px;
+            position: absolute;
+            overflow-x: visible;
+            overflow-y: visible;
+            transform: matrix(1, 0, 0, 1, 765, 226) rotate(-90deg);
+            transform-origin: center center;
+        }
+
+        #Rectangle_1 {
+            fill: rgb(42, 42, 42);
+            stroke: rgb(112, 112, 112);
+            stroke-width: 1px;
+            stroke-linejoin: miter;
+            stroke-linecap: butt;
+            stroke-miterlimit: 4;
+            shape-rendering: auto;
+        }
+
+        .Rectangle_1 {
+            position: absolute;
+            overflow-x: visible;
+            overflow-y: visible;
+            width: 488px;
+            height: 205px;
+            left: 27px;
+            top: 342px;
+        }
+
+        #Rectangle_2 {
+            fill: rgb(203, 11, 22);
+        }
+
+        .Rectangle_2 {
+            position: absolute;
+            overflow-x: visible;
+            overflow-y: visible;
+            width: 59px;
+            height: 11px;
+            left: 0px;
+            top: 0px;
+        }
+
+        #Dcouvrez_FoodEatUp___la_soluti {
+            font-weight: bold;
+            font-size: 28px;
+            color: rgb(203, 11, 22);
+            text-align: left;
+            margin-top: 30%;
+        }
+
+
+
+        .section1 {
+            position: relative;
+            margin-top: 20%;
+            align-items: center;
+            background-color: rgb(242, 242, 242);
+            padding: 2%;
+        }
+
+        .cards {
+            background-color: rgb(242, 242, 242);
+            padding: 10px;
+            border-radius: 8px;
+            margin-top: 10%;
+        }
+
+        .center-card {
+            align-items: center;
+            text-align: center;
+            width: 90%;
+            padding: 10px;
+            /* Ajuste la largeur */
+            margin: 20px auto;
+            /* Centre horizontalement */
+        }
+
+        .txt {
+            color: black;
+            text-align: left;
+            font-family: "Segoe UI";
+            font-style: normal;
+            font-weight: normal;
+            font-size: 16px;
+        }
+
+        .cards-container {
+            width: 60%;
+            margin: 0 auto;
+            position: relative;
+            text-align: center;
+            align-items: center;
+        }
+
+        .btn-rdv {
+            display: inline-block;
+            background-color: rgb(222, 10, 10);
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-align: center;
+            transition: all 0.3s ease-in-out;
+        }
+
+        .section2 {
+            margin-top: 10%;
+        }
+
+        .section3 {
+            background-color: rgb(42, 42, 42);
+            position: relative;
+            margin-top: 10%;
+        }
+
+        .section4 {
+            background-color: white;
+            position: relative;
+            overflow: hidden;
+            margin: 0;
+            height: auto;
+            top: 7%;
+        }
+
+        .footer-wrapper {
+            margin-top: 0;
+            padding: 0 30px;
+            display: flex;
+            bottom: 0;
+            width: 100%;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            z-index: 1;
+        }
+
+        .footer-left {
+            text-align: left;
+            flex: 1;
+        }
+
+        .footer-right {
+            text-align: right;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        #Rservez_un_crneau_gratuit__de_ {
+            white-space-collapse: collapse;
+            text-wrap-mode: nowrap;
+            font-family: "Segoe UI";
+            font-style: normal;
+            font-weight: bold;
+            font-size: 15px;
+            color: rgb(17, 17, 17);
+            letter-spacing: 0.68px;
+        }
+
+        #_bienttLquipe_FoodEatUp {
+            width: 284px;
+            white-space-collapse: collapse;
+            text-wrap-mode: nowrap;
+            font-family: "Segoe UI";
+            font-style: normal;
+            font-weight: bold;
+            font-size: 15px;
+            color: rgb(18, 18, 18);
+            letter-spacing: 1.94px;
+        }
+
+        #ID06_14_18_92_25 {
+            white-space-collapse: collapse;
+            text-wrap-mode: nowrap;
+            font-family: "Segoe UI";
+            font-style: normal;
+            font-weight: bold;
+            font-size: 15px;
+            color: rgb(18, 18, 18);
+            letter-spacing: 1.94px;
+        }
+
+        #wwwfoodeatupcom {
+            white-space-collapse: collapse;
+            text-wrap-mode: nowrap;
+            font-family: "Segoe UI";
+            font-style: normal;
+            font-weight: bold;
+            font-size: 15px;
+            color: rgb(11, 11, 11);
+            letter-spacing: 1.94px;
+        }
+
+        .image-container {
+            width: 344px;
+            height: 468px;
+            left: 10%;
+            top: 0px;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+        .image-container .overlay {
+            position: absolute;
+            top: 0;
+            left: 60%;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 0, 0, 0.5);
+            /* Rouge transparent */
+            pointer-events: none;
+            /* Permet de ne pas bloquer les interactions sur l'image */
+        }
+
+
+        @media (max-width: 600px) {
+            .parallelogram {
+                width: 90%;
+                height: 90;
+            }
+
+            .parallelogram span {
+                font-size: 12px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .image-fluid {
+                height: 300px;
+            }
+
+            .rectangle {
+                width: 140px;
+                height: 75px;
+                top: 5px;
+            }
+
+            .rectangle img {
+                width: 70px;
+                height: 70px;
+            }
+
+            .text-container {
+                width: 90%;
+                max-width: 400px;
+                font-size: 14px;
+                margin-top: 20%;
+            }
+
+            .text-container1 {
+                width: 90%;
+                max-width: 400px;
+                font-size: 14px;
+                margin-top: 35%;
+                left: 9%;
+            }
+
+            .black-rectangle {
+                font-size: 14px;
+                margin-top: -5%;
+
+            }
+            
+            #Dcouvrez_FoodEatUp___la_soluti {
+            
+            margin-top: 10%;
+        }
+        .section1 {
+            margin-top: 40%;
+            
+        }
+
+        }
+
+
+
+
+
+
+        @media (max-width: 480px) {
+            .image-fluid {
+                height: 250px;
+            }
+
+            .rectangle {
+                width: 120px;
+                height: 65px;
+            }
+
+            .rectangle img {
+                width: 60px;
+                height: 60px;
+            }
+
+            .text-container {
+                width: 100%;
+                font-size: 12px;
+                padding: 15px;
+                margin-top: 40%;
+                left: 0%;
+            }
+
+            .text-container1 {
+                width: 100%;
+                font-size: 12px;
+                padding: 15px;
+                margin-top: 70%;
+                left: 0%;
+            }
+
+            .section1 {
+                width: 80%;
+                margin: 0 auto;
+                position: relative;
+                text-align: center;
+                align-items: center;
+                top: 100%;
+                margin-top: 100%;
+            }
+
+            .parallelogram {
+                width: 100%;
+                height: 100%;
+            }
+
+            .parallelogram span {
+                font-size: 12px;
+            }
+
+            #Rservez_un_crneau_gratuit__de_ {
+                font-size: 12px;
+            }
+
+            #_bienttLquipe_FoodEatUp {
+                font-size: 12px;
+            }
+
+            #ID06_14_18_92_25,
+            #wwwfoodeatupcom {
+                font-size: 12px;
+            }
+
+            #Dcouvrez_FoodEatUp___la_soluti {
+                font-weight: bold;
+                font-size: 20px;
+                color: rgb(203, 11, 22);
+                text-align: left;
+                margin-top: 10%;
+            }
+
+            .black-rectangle {
+
+                margin-top: -25%;
+                width: 80%;
+                font-size: 10px;
+
+
+            }
+          
+    }
+    </style>
+</head>
+
+<body>
+    <div class="full">
+        <!--header-->
+        <div class="container py-4">
+            <div class="row ">
+                <div class="col-md-6 ">
+                    <img id="foodeatup_LOGO_2x" class="img-fluid mb-2"
+                        src="https://rapido-software.s3.eu-west-3.amazonaws.com/rapidosoftware/template_images/FJtoYy1PyrtzlwSPvhz6nYvfkCZhZOtAnp0m2C3s.png"
+                        alt="FoodEatUp Logo" />
+                    <div id="Dcouvrez_FoodEatUp___la_soluti">
+                        <span>Découvrez FoodEatUp : <br>la solution de gestion</span><br>
+                        <span class="text-dark">tout-en-un pour les</span><br>
+                        <span>restaurateurs</span>
+                    </div>
+                </div>
+                <div class="col-md-6 ">
+                    <img class="img-fluid" style="width: 60%;"
+                        src="https://rapido-software.s3.eu-west-3.amazonaws.com/rapidosoftware/template_images/ryg11miypnt2d2fHU1GznUIWxS9W46sHLE733L8s.jpg"
+                        alt="FoodEatUp">
+                </div>
+            </div>
+
+            <!-- Card sous l'image -->
+            <div class="black-rectangle text-white  ">
+                <span>Vous cherchez à optimiser la gestion de votre restaurant et à simplifier vos opérations au
+                    quotidien ?
+                    Avec FoodEatUp, découvrez une solution innovante qui s'adapte à vos besoins et à ceux de votre
+                    équipe en
+                    cuisine, pour une organisation plus efficace et rentable. Plus qu'un simple logiciel de caisse,
+                    FoodEatUp transforme l'expérience de gestion avec des fonctionnalités uniques conçues pour les
+                    professionnels de la restauration.</span>
+            </div>
+        </div>
+
+
+
+        <!--end header-->
+
+        <div class="section1">
+            <div class="cards-container">
+                <span style="font-family:Segoe UI;
+                    font-style:normal;
+                    font-weight:bold;
+                    font-size:26px;
+                    color:rgb(203, 11, 22);" class="fw-bold mb-3">Le Lorem Ipsum est simplement</span>
+                <div class="row justify-content-center">
+                    <!-- Card 1 -->
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-6 mb-4">
+                        <div class="cards">
+                            <span style="font-family: 'Segoe UI'; font-weight: bold; color: rgb(203, 11, 22);">1. Un
+                                contrôle total de la chaîne de production</span><br>
+                            <span class="txt">FoodEatUp vous permet de gérer chaque étape de la production, de l'achat
+                                des ingrédients à la livraison des plats. Gérez vos stocks en temps réel, centralisez
+                                vos commandes fournisseurs et optimisez vos coûts de revient pour une maîtrise complète
+                                de votre activité.</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-6 mb-4">
+                        <div class="cards">
+                            <span style="font-family: 'Segoe UI'; font-weight: bold; color: rgb(203, 11, 22);">2.
+                                Prédiction de la consommation grâce aux données</span><br>
+                            <span class="txt">Grâce à l'intégration de données en temps réel et l'analyse des
+                                événements, météo et habitudes locales, FoodEatUp vous aide à anticiper la demande.
+                                Imaginez pouvoir planifier la production avec précision et réduire le gaspillage
+                                alimentaire – un avantage à la fois économique et écologique.</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-6 mb-4">
+                        <div class="cards">
+                            <span style="font-family: 'Segoe UI'; font-weight: bold; color: rgb(203, 11, 22);">3.
+                                Simplifiez la communication en interne</span><br>
+                            <span class="txt">La fonctionnalité de communication intégrée vous permet de créer des
+                                visuels promotionnels en un clic, pour partager vos offres directement avec votre équipe
+                                ou vos clients. Vos équipes restent informées, vos clients engagés !</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-6 mb-4">
+                        <div class="cards">
+                            <span style="font-family: 'Segoe UI'; font-weight: bold; color: rgb(203, 11, 22);">4.
+                                Respect des normes sanitaires </span><br>
+                            <span class="txt">FoodEatUp vous accompagne dans le respect des normes en matière de
+                                sécurité alimentaire. Gérez le relevé des températures, assurez la traçabilité des
+                                produits, et maintenez la qualité de vos plats grâce à des rappels automatiques et des
+                                rapports détaillés..</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-6 mb-4">
+                        <div class="cards center-card">
+                            <span style="font-family: 'Segoe UI'; font-weight: bold; color: rgb(203, 11, 22);">5. Un
+                                avatar 3D assistant</span><br>
+                            <span class="txt">Avec la prochaine version de FoodEatUp, découvrez l'avatar 3D, un
+                                assistant virtuel capable de donner des directives précises et de prendre des
+                                initiatives en fonction des données en temps réel. Préparation de postes, suggestions de
+                                commandes, et bien plus encore !</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- fin section cards -->
+        <!--debut section 2-->
+        <div class="section2">
+            <div class="container position-relative text-center text-md-start">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <h2 class="fw-bold" style="color: rgb(222, 10, 10);">Bénéficiez d’une démonstration gratuite !
+                        </h2>
+                        <p style=" font-family:Segoe UI;
+                        font-style:normal;
+                        font-weight:bold;
+                        font-size:16px;
+                        color:rgb(42, 42, 42);">
+                            Envie d’en savoir plus ? Réservez dès maintenant une démonstration </span>
+                            <span style="color:rgba(222,10,10,1) ;">gratuite de 30 minutes</span>
+                            <span> pour explorer toutes les fonctionnalités de FoodEatUp et voir comment il peut
+                                transformer votre quotidien en cuisine.
+                        </p>
+                        <a href="#" class=" mt-3 btn-rdv">Réservez votre créneau ici</a>
+                    </div>
+                    <div class="col-md-6 text-center">
+                        <img src="https://rapido-software.s3.eu-west-3.amazonaws.com/rapidosoftware/template_images/W7AAPcnay4RwUBJ3nF4Q3OhIIBABWN9Vn9by1KkF.png"
+                            alt="Business Team" class="img-fluid mt-4 mt-md-0">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section2">
+            <div class="container position-relative text-center text-md-start">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <img src="https://rapido-software.s3.eu-west-3.amazonaws.com/rapidosoftware/template_images/UtpGhJqkaFTK5gdcz4wyesrXUthuZvNbyyQETEfz.png"
+                            alt="Business Team" class="img-fluid mt-4 mt-md-0">
+                    </div>
+                    <div class="col-md-6 text-center">
+                        <h3 class="fw-bold" style="color: rgb(222, 10, 10);">Un tarif transparent</h3>
+                        <p style=" font-family:Segoe UI;
+                        font-style:normal;
+                        font-weight:bold;
+                        font-size:16px;
+                        color:rgb(42, 42, 42);">
+                            Nous proposons une tarification simple, sans frais cachés et sans engagement de durée, à
+                            </span>
+                            <span style=" font-style:normal;
+      font-weight:bold;">partir de 200 € HT/jour</span>
+                            <span>. Profitez d’un outil complet, adapté à tous les types de restaurations.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--fin section 2-->
+        <!--debut section3-->
+        <div class="section3">
+            <div class="container text-center mt-5">
+                <div class="row">
+                    <div class="col-12">
+                        <h2 style="color:rgb(255, 255, 255);" class=" fw-bold fs-3 mb-3">
+                            Le Lorem Ipsum est simplement
+                        </h2>
+                    </div>
+                    <div class="col-12">
+                        <p class="text-white fs-5" style=" font-family:Segoe UI;
+                        font-style:normal;
+                        font-weight:bold;
+                        font-size:16px;
+                        color:rgb(255, 255, 255);">
+                            Ne laissez plus la gestion vous ralentir. Rejoignez les restaurateurs qui utilisent déjà
+                            FoodEatUp pour gagner en efficacité et offrir un service de qualité à leurs clients.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!--fin section 3-->
+        <!--footer-->
+        <div class="section4">
+            <div class="container-fluid position-relative text-white py-5">
+                <div class="footer-wrapper">
+                    <div class="footer-left">
+                        <img src="https://rapido-software.s3.eu-west-3.amazonaws.com/rapidosoftware/template_images/ayxGbOtEFMZJtZ7l3b3ykIIryXv81fSeXyLpDPao.png"
+                            class="
+                            img-fluid mt-4 mt-md-0"><br>
+                        <span id="Rservez_un_crneau_gratuit__de_">Réservez un créneau gratuit <br />de 30 min ici : Lien
+                            vers RDV</span>
+                    </div>
+                    <div class="footer-right">
+                        <span id="ID06_14_18_92_25">06 14 18 92 25</span>
+                        <span id="wwwfoodeatupcom">www.foodeatup.com</span>
+                    </div>
+                </div>
+                <!-- Bottom Centered Text -->
+                <div class="footer-bottom">
+                    <span id="_bienttLquipe_FoodEatUp">À bientôt, L'équipe FoodEatUp</span>
+                </div>
+            </div>
+        </div>
+        <!--fin footer-->
+
+    </div>
+</body>
+
+</html>

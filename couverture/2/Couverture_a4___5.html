@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>couverture3</title>
+	<style>
+		.main {
+			position: absolute;
+			height: 1123px;
+			width: 794px;
+			top: 0px;
+			left: 0px;
+			z-index: 0;
+			overflow: hidden;
+			background-color: white;
+		}
+
+		.triangle-rectangle {
+			z-index: 1;
+			width: 0;
+			height: 0;
+			border-top: 450px solid rgba(147, 28, 48, 1);
+			border-left: 0 solid transparent;
+			border-right: 600px solid transparent;
+			border-bottom: 0 solid transparent;
+			position: absolute;
+			top: 0;
+			left: 0;
+		}
+
+		.rectangle {
+			z-index: 2;
+			position: absolute;
+			height: 70px;
+			background-color: rgba(236,33,63,1);;
+			width: 800px;
+			rotate: -35deg;
+			left: -100px;
+		}
+
+		.trianglebas {
+			z-index: 1;
+			width: 0;
+			height: 0;
+			border-top: 0 solid transparent;
+			border-left: 700px solid transparent;
+			border-right: 0 solid transparent;
+			border-bottom: 450px solid rgba(147, 28, 48, 1);
+			position: absolute;
+			bottom: 0;
+			left: 480px;
+		}
+
+		.imagecontainer {
+			width: 360px;
+			height: 850px;
+			position: absolute;
+			z-index: 3;
+			top: 200px;
+			left: 40px;
+		}
+
+		.titre {
+			z-index: 2;
+			left: 439px;
+			top: 396px;
+			position: absolute;
+			overflow: visible;
+			width: 302px;
+			height: 50px;
+			text-align: left;
+			font-family: Segoe UI;
+			font-style: normal;
+			font-weight: bold;
+			font-size: 70px;
+			color: rgba(147, 28, 48, 1);
+		}
+
+		.text {
+			z-index: 2;
+			left: 438px;
+			top: 646px;
+			position: absolute;
+			overflow: visible;
+			width: 303px;
+			height: 231px;
+			text-align: left;
+			font-family: Segoe UI;
+			font-style: normal;
+			font-weight: bold;
+			font-size: 19px;
+			color: rgba(72, 72, 72, 1);
+		}
+
+		.site {
+			z-index: 2;
+			left: 50px;
+			top: 1086px;
+			position: absolute;
+			overflow: visible;
+			width: 332px;
+			height: 50px;
+			white-space: nowrap;
+			text-align: left;
+			font-family: Segoe UI;
+			font-style: normal;
+			font-weight: bold;
+			font-size: 15px;
+			color: rgba(72, 72, 72, 1);
+			letter-spacing: 9.95px;
+		}
+
+		.logo {
+			z-index: 2;
+			left: 442px;
+			top: 293px;
+			position: absolute;
+			overflow: visible;
+			width: 90px;
+			height: 50px;
+			white-space: nowrap;
+			text-align: left;
+			font-family: Segoe UI;
+			font-style: normal;
+			font-weight: bold;
+			font-size: 39px;
+			color: rgba(31, 31, 32, 1);
+		}
+	</style>
+</head>
+
+<body>
+	<div class="main">
+		<div class="triangle-rectangle"></div>
+		<div class="rectangle"></div>
+		<div class="trianglebas"></div>
+		<div class="imagecontainer">
+			<img class="image" src="krakenimages-Y5bvRlcCx8k-unspl.png">
+		</div>
+		<div class="logo">
+			<span>Logo</span>
+		</div>
+		<div class="titre">
+			<span>Le Lorem Ipsum</span>
+		</div>
+		<div class="text">
+			<span>Le Lorem Ipsum est simplement du faux texte employé dans la composition et la mise en page avant
+				impression. Le Lorem Ipsum est le faux texte standard de l'imprimerie depuis les années 1500, quand un
+				imprimeur anonyme assembla</span>
+		</div>
+		<div class="site">
+			<span>www.siteweb.com</span>
+		</div>
+	</div>
+</body>
+
+</html>

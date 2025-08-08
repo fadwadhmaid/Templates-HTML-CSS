@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Post1</title>
+	<style>
+		.main {
+			position: relative;
+			overflow: hidden;
+			width: 1080px;
+			height: 1080px;
+			background-color: white;
+			z-index: 0;
+			left: 0;
+			top: 0;
+		}
+
+		.background-image {
+			position: absolute;
+			width: 1080px;
+			height: 1080px;
+			opacity: 0.42;
+			z-index: 0;
+			left: 0;
+			top: 0;
+		}
+
+		.circlehaut {
+			width: 350px;
+			height: 250px;
+			position: absolute;
+			z-index: 1;
+			background-color: rgba(119, 139, 114, 1);
+			border-radius: 50%;
+			top: -90px;
+			left: -60px;
+		}
+
+		.circlebas {
+			width: 350px;
+			height: 250px;
+			position: absolute;
+			z-index: 1;
+			background-color: rgba(119, 139, 114, 1);
+			border-radius: 50%;
+			bottom: 0;
+			left: 75%;
+			top: 85%;
+		}
+
+		.logo {
+			z-index: 1;
+			left: 600px;
+			top: 100px;
+			position: absolute;
+			overflow: visible;
+			width: 145px;
+			height: 50px;
+			font-family: Lato;
+			font-style: normal;
+			font-weight: bold;
+			font-size: 60px;
+			color: rgba(23, 23, 23, 1);
+			letter-spacing: 0.77px;
+		}
+
+		.image {
+			z-index: 2;
+			position: absolute;
+			width: 433px;
+			height: 500px;
+			left: 80px;
+			top: 150px;
+			overflow: visible;
+		}
+
+		.Path_rectangle {
+			z-index: 1;
+			fill: rgba(119, 139, 114, 1);
+			position: absolute;
+			width: 650px;
+			height: 350px;
+			left: 340px;
+			top: 280px;
+			transform: matrix(1, 0, 0, 1, 0, 0);
+		}
+
+		.titre {
+			z-index: 2;
+			left: 430px;
+			top: 340px;
+			position: absolute;
+			width: 600px;
+			height: 100px;
+			font-family: Lato;
+			font-style: normal;
+			font-weight: bold;
+			font-size: 55px;
+			color: white;
+			letter-spacing: 0.77px;
+		}
+
+		.sous-titre {
+			z-index: 2;
+			left: 380px;
+			top: 580px;
+			position: absolute;
+			text-align: center;
+			width: 600px;
+			height: 100px;
+			font-family: Lato;
+			font-style: normal;
+			font-size: 55px;
+			color: black;
+			letter-spacing: 0.77px;
+		}
+
+		.box {
+			z-index: 2;
+			position: absolute;
+			width: 600px;
+			height: 50px;
+			border-radius: 10px;
+			background-color: white;
+			top: 850px;
+			left: 300px;
+
+			display: flex;
+			align-items: center;
+			justify-content: center;
+		}
+
+		.txt {
+			z-index: 2;
+			font-family: Lato;
+			font-size: 25px;
+			color: black;
+			letter-spacing: 0.77px;
+		}
+
+		.left {
+			z-index: 3;
+			position: absolute;
+			width: 44px;
+			height: 43px;
+			left: 280px;
+			top: 850px;
+			overflow: visible;
+		}
+
+		.droite {
+			z-index: 3;
+			position: absolute;
+			width: 43px;
+			height: 43px;
+			left: 880px;
+			top: 850px;
+			overflow: visible;
+		}
+	</style>
+</head>
+
+<body>
+	<div class="main">
+		<img class="background-image" src="corner-decorating-ideas-hero.png">
+		<div class="circlehaut"></div>
+		<div class="circlebas"></div>
+		<div class="logo">
+			<span>Logo</span>
+		</div>
+		<!--
+		
+		-->
+		<div class="imagecontainer">
+			<img class="image" src="ID1000158169_1.png">
+		</div>
+		<svg class="Path_rectangle" viewBox="-25.74 -0.228 751.701 350">
+			<path id="Path_rectangle"
+				d="M -0.526947021484375 -0.22784423828125 L 688.3182983398438 0 C 709.1077270507813 0 725.9608764648438 17.8538646697998 725.9608764648438 39.87772369384766 L 725.9608764648438 211.3519439697266 C 725.9608764648438 233.3757934570313 709.1077270507813 251.2296600341797 688.3182983398438 251.2296600341797 L -25.74041748046875 248.7410278320313 L -0.526947021484375 -0.22784423828125 Z">
+			</path>
+		</svg>
+		<div class="titre">
+			<span>La fete du printemps <br> 24 Mars </span>
+		</div>
+		<div class="sous-titre">
+			<span>Faites entrer le printemps chez vous !</span>
+		</div>
+		<div class="box">
+			<span class="txt">Faites entrer le printemps chez vous !</span>
+		</div>
+		<img class="left" src="ID5804526.png">
+		<img class="droite" src="ID5804526_b.png">
+	</div>
+</body>
+
+</html>

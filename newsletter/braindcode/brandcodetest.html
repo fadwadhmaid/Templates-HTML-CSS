@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .full {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .image-fluid {
+            width: 100%;
+            height: 500px;
+            /* Hauteur fixe sur grand écran */
+            object-fit: cover;
+        }
+
+        .rectangle {
+            width: 174px;
+            height: 93px;
+            background-color: rgb(32, 32, 32);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            left: 50%;
+            /* Ajustement pour un meilleur rendu */
+            transform: translateX(-50%);
+        }
+
+        .rectangle img {
+            width: 90px;
+            height: 90px;
+        }
+
+
+        .text-container {
+            background-color: rgba(9, 62, 133, 0.7);
+            width: 80%;
+            max-width: 550px;
+            height: auto;
+            margin: 10px auto;
+            padding: 20px;
+            text-align: left;
+            color: white;
+            font-family: "Segoe UI", sans-serif;
+            margin-top: 15%;
+            left: 5%;
+            position: absolute;
+        }
+
+        .text-container1 {
+            background-color: rgba(32, 32, 32, 0.8);
+            width: 80%;
+            max-width: 550px;
+            height: auto;
+            margin: 10px auto;
+            padding: 20px;
+            text-align: center;
+            color: white;
+            font-family: "Segoe UI", sans-serif;
+            position: absolute;
+            margin-top: 22%;
+            left: 30%;
+        }
+
+        .parallelogram {
+            background-color: rgb(37, 88, 158);
+            width: 80%;
+            height: 98px;
+            transform: skew(-20deg);
+            position: relative;
+            box-shadow: -12px -1px 14px rgba(0, 0, 0, 0.16);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            left: 10%;
+        }
+
+        .parallelogram span {
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            transform: skew(20deg);
+            /* Annule l'inclinaison du parent */
+            text-align: center;
+        }
+
+        .section1 {
+            position: relative;
+            margin-top: 20%;
+            align-items: center;
+            background-color: rgb(242, 242, 242);
+            padding: 2%;
+        }
+
+        .cards {
+            background-color: rgb(242, 242, 242);
+            padding: 10px;
+            border-radius: 8px;
+            margin-top: 10%;
+        }
+
+        .center-card {
+            align-items: center;
+            text-align: center;
+            width: 90%;
+            padding: 10px;
+            /* Ajuste la largeur */
+            margin: 20px auto;
+            /* Centre horizontalement */
+        }
+
+        .txt {
+            color: black;
+            text-align: left;
+            font-family: "Segoe UI";
+            font-style: normal;
+            font-weight: normal;
+            font-size: 16px;
+        }
+
+        .cards-container {
+            width: 60%;
+            margin: 0 auto;
+            position: relative;
+            text-align: center;
+            align-items: center;
+        }
+
+        .btn-rdv {
+            display: inline-block;
+            background-color: rgb(14, 60, 180);
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-align: center;
+            transition: all 0.3s ease-in-out;
+        }
+
+        .section2 {
+            margin-top: 10%;
+        }
+
+        .section3 {
+            background-color: rgb(242, 242, 242);
+            margin-top: 10%;
+            height: 20%;
+        }
+
+        .section4 {
+            background-color: white;
+            position: relative;
+            margin: 0;
+            margin-top: 10%;
+        }
+
+        .footer-wrapper {
+            margin-top: 0;
+            padding: 0 30px;
+            display: flex;
+            bottom: 0;
+            width: 100%;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            z-index: 1;
+        }
+
+        .footer-left {
+            text-align: left;
+            flex: 1;
+        }
+
+        .footer-right {
+            text-align: right;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        #Rservez_un_crneau_gratuit__de_ {
+            white-space-collapse: collapse;
+            text-wrap-mode: nowrap;
+            font-family: "Segoe UI";
+            font-style: normal;
+            font-weight: bold;
+            font-size: 15px;
+            color: rgb(17, 17, 17);
+            letter-spacing: 0.68px;
+        }
+
+        #_bienttLquipe_FoodEatUp {
+            width: 284px;
+            white-space-collapse: collapse;
+            text-wrap-mode: nowrap;
+            font-family: "Segoe UI";
+            font-style: normal;
+            font-weight: bold;
+            font-size: 15px;
+            color: rgb(18, 18, 18);
+            letter-spacing: 1.94px;
+        }
+
+        #ID06_14_18_92_25 {
+            white-space-collapse: collapse;
+            text-wrap-mode: nowrap;
+            font-family: "Segoe UI";
+            font-style: normal;
+            font-weight: bold;
+            font-size: 15px;
+            color: rgb(18, 18, 18);
+            letter-spacing: 1.94px;
+        }
+
+        #wwwfoodeatupcom {
+            white-space-collapse: collapse;
+            text-wrap-mode: nowrap;
+            font-family: "Segoe UI";
+            font-style: normal;
+            font-weight: bold;
+            font-size: 15px;
+            color: rgb(11, 11, 11);
+            letter-spacing: 1.94px;
+        }
+
+        @media (max-width: 600px) {
+            .parallelogram {
+                width: 90%;
+                height: 90;
+            }
+
+            .parallelogram span {
+                font-size: 12px;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .image-fluid {
+                height: 300px;
+                /* Réduction de la hauteur sur mobile */
+            }
+
+            .rectangle {
+                width: 140px;
+                height: 75px;
+                top: 5px;
+            }
+
+            .rectangle img {
+                width: 70px;
+                height: 70px;
+            }
+
+            .text-container {
+                width: 90%;
+                max-width: 400px;
+                font-size: 14px;
+                margin-top: 20%;
+            }
+
+            .text-container1 {
+                width: 90%;
+                max-width: 400px;
+                font-size: 14px;
+                margin-top: 35%;
+                left: 9%;
+            }
+
+            .section1 {
+                margin-top: 28%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .image-fluid {
+                height: 250px;
+            }
+
+            .rectangle {
+                width: 120px;
+                height: 65px;
+            }
+
+            .rectangle img {
+                width: 60px;
+                height: 60px;
+            }
+
+            .text-container {
+                width: 100%;
+                font-size: 12px;
+                padding: 15px;
+                margin-top: 40%;
+                left: 0%;
+            }
+
+            .text-container1 {
+                width: 100%;
+                font-size: 12px;
+                padding: 15px;
+                margin-top: 70%;
+                left: 0%;
+            }
+
+            .section1 {
+                width: 80%;
+                margin: 0 auto;
+                position: relative;
+                text-align: center;
+                align-items: center;
+                top: 100%;
+                margin-top: 100%;
+            }
+
+            .parallelogram {
+                width: 100%;
+                height: 100%;
+            }
+
+            .parallelogram span {
+                font-size: 12px;
+            }
+            #Rservez_un_crneau_gratuit__de_ {
+            font-size: 16px;
+        }
+
+        #_bienttLquipe_FoodEatUp {
+            font-size: 14px;
+        }
+
+        #ID06_14_18_92_25,
+        #wwwfoodeatupcom {
+            font-size: 14px;
+        }
+        }
+        
+    </style>
+</head>
+
+<body>
+    <div class="full">
+        <img class="image-fluid"
+            src="https://rapido-software.s3.eu-west-3.amazonaws.com/rapidosoftware/template_images/IgaUtKCQ8Ty0oDj8GqNUxNfcfh9HuhJX7ZNrpLwx.png" />
+
+        <!-- Logo -->
+        <div class="rectangle">
+            <img
+                src="https://rapido-software.s3.eu-west-3.amazonaws.com/rapidosoftware/template_images/ycCQ82BOBmwElglHTZDzcTGAgAe5CW9s77ZuPuUX.png" />
+        </div>
+
+        <!-- Texte principal -->
+        <div class="text-container">
+            <span>Développez vos projets digitaux avec <br />Braindcode, votre partenaire en<br />intégration
+                RapidoSoftware</span>
+        </div>
+
+        <!-- Texte secondaire -->
+        <div class="text-container1">
+            <span>
+                Vous cherchez un partenaire fiable pour le développement de vos projets web et applications ?
+                Braindcode est là pour transformer vos idées en solutions concrètes.
+                Nous sommes une jeune agence spécialisée dans l’intégration de RapidoSoftware,
+                et nous mettons à votre disposition une équipe d'experts passionnés pour répondre à vos besoins
+                digitaux, de la conception à la mise en production.
+            </span>
+        </div>
+
+        <div class="section1">
+            <div class="cards-container">
+                <div class="parallelogram">
+                    <span class="fw-bold mb-3">Le Lorem Ipsum est simplement</span>
+                </div>
+                <div class="row justify-content-center">
+                    <!-- Card 1 -->
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-6 mb-4">
+                        <div class="cards">
+                            <span style="font-family: 'Segoe UI'; font-weight: bold; color: rgb(14, 60, 180);">1. Une
+                                expertise complète pour vos <br> projets</span><br>
+                            <span class="txt">Braindcode regroupe des spécialistes en UX/UI, back-end, front-end,
+                                data/IA, et graphisme. Notre objectif est de fournir une solution sur mesure pour chaque
+                                projet, qu'il s'agisse d'une plateforme e-commerce, d'un CRM personnalisé ou d'un site
+                                vitrine.</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-6 mb-4">
+                        <div class="cards">
+                            <span style="font-family: 'Segoe UI'; font-weight: bold; color: rgb(14, 60, 180);">2. Des
+                                outils innovants pour booster votre productivité</span><br>
+                            <span class="txt">Grâce à notre expertise en RapidoSoftware, nous pouvons vous aider à gérer
+                                vos projets avec des solutions comme RapidoCRM, RapidoCMS, et RapidoRH. Ces outils sont
+                                conçus pour simplifier la gestion de vos équipes, l’automatisation des tâches et la
+                                communication interne, vous permettant ainsi de rester concentré sur votre cœur de
+                                métier.</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-6 mb-4">
+                        <div class="cards">
+                            <span style="font-family: 'Segoe UI'; font-weight: bold; color: rgb(14, 60, 180);">3.
+                                Accompagnement dans la recherche de subventions</span><br>
+                            <span class="txt">Chez Braindcode, nous croyons au potentiel de chaque projet. C’est
+                                pourquoi nous proposons un service d’accompagnement dans la recherche de subventions,
+                                ainsi que la création de PitchDeck et Business Plan. Nous vous aidons à obtenir les
+                                financements nécessaires pour propulser vos projets.</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-6 mb-4">
+                        <div class="cards">
+                            <span style="font-family: 'Segoe UI'; font-weight: bold; color: rgb(14, 60, 180);">4. Une
+                                méthode de conception orientée résultat </span><br>
+                            <span class="txt">AIDA<br />En utilisant la méthode AIDA (Attention, Intérêt, Désir,
+                                Action), nous construisons des sites et des applications conçus pour captiver votre
+                                audience dès le premier clic. Nous intégrons également des mots-clés spécifiques et
+                                optimisons pour le référencement, garantissant ainsi la visibilité de vos projets en
+                                ligne.</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-6 mb-4">
+                        <div class="cards center-card">
+                            <span style="font-family: 'Segoe UI'; font-weight: bold; color: rgb(14, 60, 180);">5.
+                                Transparence tarifaire et flexibilité</span><br>
+                            <span class="txt">Nous offrons une tarification de 200 € HT/jour, sans engagement de durée
+                                et sans frais cachés. Nous savons que chaque projet est unique, c'est pourquoi nous nous
+                                adaptons à votre rythme et à vos besoins spécifiques.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- fin section cards -->
+        <!--debut section 2-->
+        <div class="section2">
+            <div class="container position-relative text-center text-md-start">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <h2 class="fw-bold" style="color: rgb(14, 60, 180);">Obtenez une démonstration gratuite !</h2>
+                        <p style=" font-family:Segoe UI;
+                        font-style:normal;
+                        font-weight:bold;
+                        font-size:16px;
+                        color:rgb(42, 42, 42);">
+                            Envie de discuter de votre projet ? Réservez un créneau gratuit de 30 minutes avec notre
+                            équipe pour explorer comment Braindcode peut vous accompagner dans la réalisation de vos
+                            objectifs.
+                        </p>
+                        <a href="#" class=" mt-3 btn-rdv">Réservez votre créneau ici</a>
+                    </div>
+                    <div class="col-md-6 text-center">
+                        <img src="https://rapido-software.s3.eu-west-3.amazonaws.com/rapidosoftware/template_images/m0eufK87RhOWhp50H3lQT2E2bBwwFVg1dJSOsYgz.png"
+                            alt="Business Team" class="img-fluid mt-4 mt-md-0">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--fin section 2-->
+        <!--debut section3-->
+        <div class="section3">
+            <div class="container text-center mt-5">
+                <div class="row">
+                    <div class="col-12">
+                        <h2 style="color:rgb(58, 122, 185);" class=" fw-bold fs-3 mb-3">
+                            Le Lorem Ipsum est simplement
+                        </h2>
+                    </div>
+                    <div class="col-12">
+                        <p class="text-dark fs-5" style=" font-family:Segoe UI;
+                        font-style:normal;
+                        font-weight:bold;
+                        font-size:16px;
+                        color:rgb(42, 42, 42);">
+                            Que vous soyez une start-up, une PME ou une grande entreprise, Braindcode est votre allié
+                            pour réussir dans le monde digital. Faites confiance à notre expertise pour donner vie à vos
+                            idées et atteindre vos ambitions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!--fin section 3-->
+        <!--footer-->
+        <div class="section4">
+            <div class="container position-relative">
+                <div class="row align-items-center text-center text-md-start">
+                    <div class="col-12 d-flex flex-column flex-md-row justify-content-between align-items-center">
+                        <!-- Partie gauche -->
+                        <div class="footer-left">
+                            <h2 class="fw-bold ">Logo</h2>
+                            <p class="text-dark" style=" font-family: Segoe UI;
+                            font-style: normal;
+                            font-weight: bold;
+                            font-size: 15px;">
+                                Réservez un créneau gratuit <br /> de 30 min ici : <a href="#"
+                                    class="text-dark">Lien vers RDV</a>
+                            </p>
+                        </div>
+                        <div class="footer-right text-md-end">
+                            <h2 class="text-dark" style=" font-family: Segoe UI;
+                            font-style: normal;
+                            font-weight: bold;
+                            font-size: 15px;">06 14 18 92 25</h2>
+                            <p class="text-dark" style=" font-family: Segoe UI;
+                            font-style: normal;
+                            font-weight: bold;
+                            font-size: 15px;">www.foodeatup.com</p>
+                        </div>
+                    </div>
+                    <div class="col-12 text-center mt-3">
+                        <p class="text-dark fw-bold" style=" font-family: Segoe UI;
+                        font-style: normal;
+                        font-weight: bold;
+                        font-size: 15px;">À bientôt</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--fin footer-->
+
+    </div>
+</body>
+
+</html>
